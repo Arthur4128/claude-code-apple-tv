@@ -10,6 +10,22 @@ You ──► Siri Remote ──► this app on Apple TV ──► your computer
 
 ---
 
+## ✨ What makes it different
+
+Siri does what it knows. **Claude Code does what Siri can't.**
+
+Open the app and ask for something Siri on Apple TV cannot do:
+
+> **You:** "Check how much space is left on my computer."
+> **Claude Code:** runs the check on your computer.
+> **Apple TV:** "You have about 200 gigabytes left."
+
+It can do anything you put on its **[list of actions](TECHNICAL.md#let-it-do-things)**: open an app, turn on a light through your smart home system, run a script. You decide what is on the list. Nothing else can run, and important actions need a spoken "yes".
+
+**One limit:** Siri does not hand over by itself when it gets stuck, because Apple does not let other programs see what you asked Siri. You ask inside the app.
+
+---
+
 ## 💡 Not a programmer? This is for you
 
 You set this up **by talking to Claude Code**. You don't need to know how to program or remember any commands.
@@ -112,7 +128,9 @@ Claude Code [does not work with the free Claude plan](https://code.claude.com/do
 
 > You need to open the app first. Siri on Apple TV does not pass questions to Claude Code, and Apple does not let other apps listen through the remote. Dictation into a text field is allowed, so that is what this app uses.
 
-It can answer questions and search the web. It never runs commands, and it does not control lights, music or the device itself. It can also work on files in one folder, but only if you [turn that on](TECHNICAL.md#let-it-work-on-files).
+It answers questions and searches the web from the start. Two more abilities are off until you turn them on: [doing things from your list](TECHNICAL.md#let-it-do-things) and [working on files in one folder](TECHNICAL.md#let-it-work-on-files). Ask Claude Code to help you set them up.
+
+If it asks you to confirm an action, answer **"yes"** or **"no"**.
 
 ---
 
@@ -129,6 +147,7 @@ It can answer questions and search the web. It never runs commands, and it does 
 | Part | Result |
 |---|---|
 | Server | ✅ Automated tests, with a stand-in for Claude Code |
+| Actions: running, confirming, refusing | ✅ Automated tests, with a stand-in for Claude Code |
 | A real answer from Claude Code | ❌ Not tested yet |
 | App compiles for the tvOS Simulator | ✅ Built on a Mac by GitHub |
 | App on a real Apple TV | ❌ Not tested yet |
