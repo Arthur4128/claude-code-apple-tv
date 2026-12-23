@@ -10,7 +10,7 @@ The device is the ears and the mouth. **Claude Code is the brain.** It uses the 
 
 This is a small tvOS app. Claude Code thinks of the answer on [your computer](server).
 
-**Status: not yet compiled or run on an Apple TV.** It was written on Windows. The [CI workflow](.github/workflows/ci.yml) builds it on a Mac after the first push, so check that result before relying on it.
+**Status: it compiles, but has not yet been run on an Apple TV.** The [CI workflow](.github/workflows/ci.yml) builds it for the tvOS Simulator on a Mac after every push.
 
 ## What it can do
 
