@@ -1,0 +1,40 @@
+# The Xcode project is generated from this file: brew install xcodegen && xcodegen
+name: ClaudeAtHome
+options:
+  bundleIdPrefix: com.example.claudeathome
+  deploymentTarget:
+    tvOS: "17.0"
+targets:
+  ClaudeAtHome:
+    type: application
+    platform: tvOS
+    sources: [Sources]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.claudeathome
+        MARKETING_VERSION: "0.2.0"
+        CURRENT_PROJECT_VERSION: "1"
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "3"
+    info:
+      path: Info.plist
+      properties:
+        CFBundleDisplayName: Ask Claude Code
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        UILaunchScreen: {}
+        NSAppTransportSecurity:
+          NSAllowsLocalNetworking: true
+          # Plain http is allowed only for addresses inside a home network.
+          NSExceptionDomains:
+            10.0.0.0/8: { NSExceptionAllowsInsecureHTTPLoads: true }
+            172.16.0.0/12: { NSExceptionAllowsInsecureHTTPLoads: true }
+            192.168.0.0/16: { NSExceptionAllowsInsecureHTTPLoads: true }
+        NSLocalNetworkUsageDescription: Connects to the computer at home that runs Claude Code.
+schemes:
+  ClaudeAtHome:
+    build:
+      targets:
+        ClaudeAtHome: all
+    run:
+      config: Debug
