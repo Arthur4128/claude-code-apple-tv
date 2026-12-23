@@ -12,6 +12,14 @@ You ──► Siri Remote ──► this app on Apple TV ──► your computer
 
 ## ✨ What makes it different
 
+### Your Apple TV is the ears and the mouth. Claude Code is the brain.
+
+| | Who | What it does |
+|---|---|---|
+| 👂 **Ears** | The Siri Remote and the app | Hear what you say |
+| 🧠 **Brain** | **Claude Code** on your computer | Understands, thinks, searches and gets things done |
+| 👄 **Mouth** | The app on your Apple TV | Speaks the answer |
+
 Siri does what it knows. **Claude Code does what Siri can't.**
 
 Open the app and ask for something Siri on Apple TV cannot do:
